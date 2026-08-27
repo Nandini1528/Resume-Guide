@@ -247,9 +247,3 @@ Full-Stack Developer • MERN Stack • UI/UX Enthusiast • AI
 **GitHub:** https://github.com/Nandini1528
 
 **LinkedIn:** www.linkedin.com/in/nandini-tekwade
-
----
-
-#  License
-
-This project is licensed under the MIT License.
